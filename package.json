@@ -8,7 +8,6 @@
     "packages/*"
   ],
   "scripts": {
-    "postinstall": "node scripts/patch-electron-plugin.mjs",
     "dev": "npm run dev --workspace=@yunodev/desktop",
     "build": "npm run build --workspaces"
   },
