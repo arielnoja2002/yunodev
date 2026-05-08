@@ -1,0 +1,18 @@
+{
+  "name": "yunodev",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "postinstall": "node scripts/patch-electron-plugin.mjs",
+    "dev": "npm run dev --workspace=@yunodev/desktop",
+    "build": "npm run build --workspaces"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

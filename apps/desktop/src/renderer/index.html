@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Content Security Policy matching security rules -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' ws://localhost:*; font-src 'self' data:;" />
+    <title>Yunodev Desktop</title>
+  </head>
+  <body class="bg-ag-bg text-ag-text-primary h-screen w-screen m-0 overflow-hidden select-none">
+    <div id="app" class="h-full w-full"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
